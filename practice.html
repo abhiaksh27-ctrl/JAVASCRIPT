@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // ------------------------------------------
+// 1️⃣ String Length
+// ------------------------------------------
+
+let str = "JavaScript Practice";
+console.log("1. Length:", str.length);
+
+let str2 = "   welcome   ";
+console.log("2. Before trim length:", str2.length);
+console.log("   After trim length:", str2.trim().length);
+
+
+// ------------------------------------------
+// 2️⃣ Transform (Uppercase / Lowercase)
+// ------------------------------------------
+
+let txt = "frontend DEVELOPMENT";  
+console.log("3. Uppercase:", txt.toUpperCase());
+console.log("   Lowercase:", txt.toLowerCase());
+
+
+// ------------------------------------------
+// 3️⃣ trim()
+// ------------------------------------------
+
+let city = "     Mumbai    ";
+console.log("5. Before trim length:", city.length);
+console.log("   Trimmed city:", city.trim());
+console.log("   After trim length:", city.trim().length);
+
+
+// ------------------------------------------
+// 4️⃣ Searching (indexOf, lastIndexOf, includes...)
+// ------------------------------------------
+
+let s = "JavaScript is a scripting language";
+
+console.log("6. First index of 's':", s.indexOf("s"));
+console.log("   Last index of 's':", s.lastIndexOf("s"));
+console.log("   Starts with 'Java':", s.startsWith("Java"));
+console.log("   Ends with 'age':", s.endsWith("age"));
+console.log("   Includes 'script':", s.includes("script")); // case-sensitive
+
+let word = "banana";
+let first = word.indexOf("a");
+let second = word.indexOf("a", first + 1);
+console.log("7. Second 'a' index in banana:", second);
+
+
+// ------------------------------------------
+// 5️⃣ substring() and slice()
+// ------------------------------------------
+
+let t = "Hello JavaScript";
+
+console.log("8. 'Hello':", t.substring(0, 5));
+console.log("   'Java':", t.substring(6, 10));
+console.log("   Last 6 chars:", t.slice(-6));
+console.log("   'Script':", t.slice(-6));
+
+console.log("9. substring(3,10):", t.substring(3, 10));
+console.log("   slice(3,10):", t.slice(3, 10));
+
+
+// ------------------------------------------
+// 6️⃣ charAt()
+// ------------------------------------------
+
+let d = "Developer";
+
+console.log("10. charAt(0):", d.charAt(0));
+console.log("    charAt(4):", d.charAt(4));
+console.log("    Last char:", d.charAt(d.length - 1));
+
+
+// ------------------------------------------
+// 7️⃣ replace()
+// ------------------------------------------
+
+let sen = "JavaScript is not bad";
+console.log("11. Replace 'bad' → 'good':", sen.replace("bad", "good"));
+
+let txt2 = "This is JavaScript and JavaScript is fun";
+console.log("12. Replace first 'is':", txt2.replace("is", "was"));
+
+
+// ------------------------------------------
+// 8️⃣ split()
+// ------------------------------------------
+
+let line = "India will win the World Cup";
+console.log("13. Characters:", line.split(""));
+console.log("    Words:", line.split(" "));
+
+console.log("14. Split fruits:", "apple-mango-grapes".split("-"));
+
+
+// ------------------------------------------
+// 9️⃣ String Merge
+// ------------------------------------------
+
+let merged = "Hello" + "World";
+console.log("15. Merged:", merged);
+    </script>
+</body>
+</html>

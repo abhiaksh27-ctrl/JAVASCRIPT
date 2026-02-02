@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let dnumber=11.55971;
+    console.log(Math.round(dnumber));//12 if we want approximate value
+    console.log(parseInt(dnumber));// 11 if we want only int value
+    console.log(Math.floor(dnumber));// 11 close to parseInt only minimum value
+    console.log(Math.ceil(dnumber));//12 irrespective of decimal value will increase the number by 1
+
+    let number=9;
+    console.log(Math.sqrt(number));
+    let number2=8;
+    console.log(Math.sqrt(number2));
+    let perfectsquare=Math.sqrt(number2).toFixed(2)
+    console.log(perfectsquare)
+    console.log(Math.pow(number2,2))
+    console.log(Math.pow(number2,0.5))
+    let random=Math.random()*6;
+    let ran=Math.ceil(random)
+    console.log(ran);
+
+    let a=parseFloat(prompt("enter your name"))
+    console.log(Math.ceil(a));
+
+
+    let ab=parseFloat(prompt("enter your number"))
+    console.log(Math.floor(ab));
+
+
+    let abc=parseFloat(prompt("enter your number"))
+    console.log(Math.sqrt(abc));
+
+
+    let x=Math.random()*10;
+    console.log(Math.ceil(x))
+
+
+    </script>
+</body>
+</html>

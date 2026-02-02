@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo">HELLO</p>
+    <script>
+     let a = document.getElementById("demo")
+     console.log(a)
+     a.innerText="HELLO DOM"
+    </script>
+
+    <p class="items">AkshAbhi</p>
+    <script>
+        document.getElementsByClassName("items")[0].style.color="red"
+    </script>
+
+    <p id="box">AkshAbhi</p>
+    <script>
+        document.getElementById("box").style.backgroundColor="aqua"
+    </script>
+
+        <ul id="list"></ul>
+        <script>
+        // Create a new li element
+ let li = document.createElement("li");
+
+// Add text to the li
+li.textContent = "New list item";
+
+// Append it inside the ul with id="list"
+document.getElementById("list").appendChild(li);
+  </script>
+
+  <script>
+    document.getElementById("remove me")
+    
+  </script>
+</body>
+</html>
